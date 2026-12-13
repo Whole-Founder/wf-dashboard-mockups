@@ -26,6 +26,10 @@ img{display:block;max-width:100%}
 .ul{text-decoration:underline 1px var(--gold);text-underline-offset:3px}
 .btn{display:flex;align-items:center;justify-content:center;width:100%;height:56px;border-radius:var(--r-sm);background:var(--gold);color:var(--navy);font:700 17px/22px var(--body);text-decoration:none;border:0;cursor:pointer;box-shadow:0 10px 30px #C8A96E33}
 .small{font-size:14px;line-height:20px;text-align:center}
+p,li,blockquote{text-wrap:pretty}
+h1,h2,h3{text-wrap:balance}
+@media (max-width:374px){p br.m,li br.m,blockquote br.m,h3 br.m{display:none}.hero h1{font-size:24px;line-height:29px}}
+@media (min-width:768px){.step p br.m,.result blockquote br.m{display:none}}
 
 /* ---------- hero ---------- */
 .hero{background:var(--navy);padding:14px 20px 44px;color:var(--white)}
@@ -116,7 +120,8 @@ img{display:block;max-width:100%}
 .seal b{font-weight:400;font-size:38px;line-height:36px;color:var(--gold);letter-spacing:.02em}
 .seal i{font-style:normal;font-size:14px;line-height:15px;color:#fff;letter-spacing:.12em}
 .seal em{font-style:normal;font-size:11px;line-height:13px;color:var(--gold);letter-spacing:.1em}
-.guarantee h3{font-size:28px;line-height:33px}
+.guarantee h3{font-size:25px;line-height:31px}
+@media (min-width:768px){.guarantee h3{font-size:32px;line-height:38px}}
 .guarantee p{font-size:17px;line-height:27px}
 .call-cta{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap:12px}
 .call-cta .small{color:var(--muted-dark)}
@@ -196,7 +201,7 @@ footer a{color:#fff;font-size:14px;line-height:44px}
       </div>
       <div class="field"><label for="e1">Email</label><input id="e1" type="email" autocomplete="email"></div>
       <div class="field"><label for="p1">Phone</label><input id="p1" type="tel" autocomplete="tel" placeholder="+1 555 123 4567"></div>
-      <label class="consent"><input type="checkbox"><span>I agree to receive texts and calls from Strong Standard, including automated, <span style="white-space:nowrap">pre-recorded</span> or <span style="white-space:nowrap">AI-voice</span> calls and marketing messages. Reply STOP to opt out anytime.</span></label>
+      <label class="consent"><input type="checkbox"><span>I agree to receive texts and calls from Strong Standard, including automated, <span style="white-space:nowrap">pre-recorded</span> or <span style="white-space:nowrap">AI-voice</span> calls and marketing messages. Reply STOP to <span style="white-space:nowrap">opt out anytime.</span></span></label>
       <button class="btn" type="submit">Continue to step 2</button>
       <p class="next">Next: a few quick questions. If it's a fit,<br class="m"> you'll pick a time for your call.</p>
       <p class="preview-note">Preview only. This form does not send.</p>
@@ -303,7 +308,7 @@ footer a{color:#fff;font-size:14px;line-height:44px}
         <p>We'll show you how you can still<br class="m"> build muscle, lose fat and protect<br class="m"> your health for the years ahead.</p>
       </div>
       <div class="step">
-        <div class="step-top"><div class="num">3</div><h3>See how a PhD-led team<br class="m"> builds a strategy around<br class="m"> your life</h3></div>
+        <div class="step-top"><div class="num">3</div><h3>See how a <span style="white-space:nowrap">PhD-led</span> team<br class="m"> builds a strategy<br class="m"> around&nbsp;your&nbsp;life</h3></div>
         <p>We take what's holding you back and<br class="m"> show you how each part of<br class="m"> the <span class="ssm">Strong Standard Method™</span> would<br class="m"> handle it, around your schedule,<br class="m"> your travel and the foods you like.</p>
         <p>If you join, you'll get your full plan<br class="m"> and roadmap at your kickoff call.</p>
       </div>
@@ -316,7 +321,7 @@ footer a{color:#fff;font-size:14px;line-height:44px}
     <div class="guarantee">
       <div class="seal"><b>24</b><i>HOUR</i><em>GUARANTEE</em></div>
       <div class="eyebrow">THE 24-HOUR “LOVE YOUR COACH<br class="m"> &amp; PLAN” GUARANTEE</div>
-      <h3 class="serif">Judge us after<br class="m"> your first<br class="m"> coaching call</h3>
+      <h3 class="serif">Judge us after<br class="m"> your first coaching call</h3>
       <p>If you join and it's not the right fit,<br class="m"> tell us within 24 hours of your<br class="m"> kickoff call. We'll switch your coach<br class="m"> or give you a full refund,<br class="m"> no questions asked.</p>
     </div>
 
@@ -330,7 +335,7 @@ footer a{color:#fff;font-size:14px;line-height:44px}
 <!-- ===== 5. Do I qualify ===== -->
 <section class="qualify">
   <div class="narrow">
-    <h2 class="serif">Do I qualify<br class="m"> for the Strong Standard<br class="m"> Game Plan Call?</h2>
+    <h2 class="serif">Do I qualify<br class="m"> for the Strong&nbsp;Standard<br class="m"> Game Plan Call?</h2>
     <p class="qlabel">The answer is <span class="ul">yes</span> if:</p>
     <ul class="yes">
       <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#C8A96E"/><path d="M6 10.3l2.7 2.7L14 7.5" fill="none" stroke="#080D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>You have a demanding job<br class="m"> and a full life, and you need<br class="m"> a plan that fits around it.</span></li>
@@ -342,7 +347,7 @@ footer a{color:#fff;font-size:14px;line-height:44px}
     <p class="qlabel" style="padding-top:8px">It isn't for you if you:</p>
     <ul class="nolist">
       <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="#080D1A" stroke-width="2.2" stroke-linecap="round"/></svg><span>Want to lose 30 lbs in 30 days,<br class="m"> or any other quick fix.</span></li>
-      <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="#080D1A" stroke-width="2.2" stroke-linecap="round"/></svg><span>Want someone to hand<br class="m"> you a plan and take full<br class="m"> responsibility for your results.</span></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="#080D1A" stroke-width="2.2" stroke-linecap="round"/></svg><span>Want someone to hand you a plan<br class="m"> and take full responsibility<br class="m"> for your results.</span></li>
       <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="#080D1A" stroke-width="2.2" stroke-linecap="round"/></svg><span>Aren't ready to be consistent yet,<br class="m"> or tend to go silent<br class="m"> when things get hard.</span></li>
       <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="#080D1A" stroke-width="2.2" stroke-linecap="round"/></svg><span>Are mainly looking<br class="m"> for the cheapest option available.</span></li>
     </ul>
@@ -356,7 +361,7 @@ footer a{color:#fff;font-size:14px;line-height:44px}
 <!-- ===== 6. Apply ===== -->
 <section class="apply" id="apply">
   <div class="narrow">
-    <h2 class="serif">Ready to apply<br class="m"> for your Strong Standard<br class="m"> Game Plan Call?</h2>
+    <h2 class="serif">Ready to apply<br class="m"> for your Strong&nbsp;Standard<br class="m"> Game Plan Call?</h2>
     <p class="intro">By the end of the call, you'll know<br class="m"> what's still possible for your body<br class="m"> and whether Dr. Joey's program<br class="m"> is the right fit.</p>
     <form class="formcard" id="bottom-form" novalidate>
       <div class="row2">
@@ -365,7 +370,7 @@ footer a{color:#fff;font-size:14px;line-height:44px}
       </div>
       <div class="field"><label for="e2">Email</label><input id="e2" type="email" autocomplete="email"></div>
       <div class="field"><label for="p2">Phone</label><input id="p2" type="tel" autocomplete="tel" placeholder="+1 555 123 4567"></div>
-      <label class="consent"><input type="checkbox"><span>I agree to receive texts and calls from Strong Standard, including automated, <span style="white-space:nowrap">pre-recorded</span> or <span style="white-space:nowrap">AI-voice</span> calls and marketing messages. Reply STOP to opt out anytime.</span></label>
+      <label class="consent"><input type="checkbox"><span>I agree to receive texts and calls from Strong Standard, including automated, <span style="white-space:nowrap">pre-recorded</span> or <span style="white-space:nowrap">AI-voice</span> calls and marketing messages. Reply STOP to <span style="white-space:nowrap">opt out anytime.</span></span></label>
       <button class="btn" type="submit">Continue to step 2</button>
       <p class="next">Next: a few quick questions. If it's a fit,<br class="m"> you'll pick a time for your call.</p>
       <p class="preview-note">Preview only. This form does not send.</p>
