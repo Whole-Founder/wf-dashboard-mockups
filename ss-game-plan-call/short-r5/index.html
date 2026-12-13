@@ -98,16 +98,16 @@ h1,h2,h3{text-wrap:balance}
 
 /* ---------- letter + call ---------- */
 .call{background:var(--navy);color:var(--white);padding:56px 16px 64px}
-.letter{display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.letter{display:flex;flex-direction:column;align-items:stretch;gap:18px;text-align:left}
 .joey-photo{width:100%;border-radius:var(--r-md);overflow:hidden;border:1px solid var(--gold-soft)}
 .joey-photo img{width:100%;height:320px;object-fit:cover;object-position:50% 18%}
-.desk{font-family:var(--serif);font-size:22px;line-height:28px;color:var(--white);padding-top:4px}
+.desk{font-family:var(--serif);font-size:22px;line-height:28px;color:var(--white);padding:6px 0 18px;border-bottom:1px solid var(--gold-soft);margin-bottom:6px}
 .desk small{display:block;font:400 14px/18px var(--display);letter-spacing:.12em;color:var(--gold);margin-bottom:6px}
 .letter p{font-size:17px;line-height:27px}
 .letter .soft{color:#FFFFFFB3}
-.letter .big{font-family:var(--serif);font-size:28px;line-height:33px;color:var(--gold);padding:4px 0}
+.letter .big{font-family:var(--serif);font-size:28px;line-height:34px;color:var(--gold);padding:4px 0 4px 16px;border-left:3px solid var(--gold)}
 .letter .promise{font-weight:700}
-.lead-in{margin:34px auto 18px;font-size:19px;line-height:28px;font-weight:700;color:var(--gold);text-align:center}
+.lead-in{margin:34px auto 18px;font-size:19px;line-height:28px;font-weight:700;color:var(--gold);text-align:left}
 .steps{display:grid;grid-template-columns:1fr;gap:16px}
 .step{background:#fff;color:var(--navy);border-radius:var(--r-sm);padding:22px 20px 24px;display:flex;flex-direction:column;gap:12px}
 .step-top{display:flex;align-items:center;gap:12px}
@@ -169,8 +169,8 @@ footer a{color:#fff;font-size:14px;line-height:44px}
   .you,.proof,.call,.qualify,.apply{padding-top:96px;padding-bottom:96px}
   .you h2,.proof-head h2,.qualify h2,.apply h2{font-size:40px;line-height:46px}
   .proof-head{max-width:720px;margin:0 auto 44px}
-  .letter{max-width:620px;margin:0 auto}
-  .joey-photo{max-width:520px}
+  .letter,.lead-in{max-width:620px;margin-left:auto;margin-right:auto}
+  .lead-in{margin-top:40px;margin-bottom:24px}
   .joey-photo img{height:420px}
   .letter .big{font-size:34px;line-height:40px}
   .steps{grid-template-columns:1fr 1fr;max-width:960px;margin:0 auto}
@@ -286,16 +286,16 @@ footer a{color:#fff;font-size:14px;line-height:44px}
     <div class="letter">
       <div class="joey-photo"><img src="assets/69e11b0150b9a3263a54cd77.webp" alt="Dr. Joey Muñoz, PhD" width="1080" height="1350"></div>
       <div class="desk"><small>FROM THE DESK OF</small>Dr. Joey Muñoz, PhD</div>
-      <p>Everybody online is trying<br class="m"> to sell you the one thing<br class="m"> that's going to fix everything.</p>
-      <p class="soft">It's your hormones. It's carbs.<br class="m"> It's gluten. It's your metabolism.</p>
-      <p class="big">It's never one thing.<br>It's much more<br class="m"> multifaceted than that.</p>
-      <p>And I'd be lying if I said anyone could<br class="m"> tell you what to do for the next 30 days<br class="m"> after one hour with you.</p>
-      <p>I can't promise you we'll solve<br class="m"> everything in 60 minutes.</p>
+      <p>Everybody online is trying to sell you the one thing that's going to fix everything.</p>
+      <p class="soft">It's your hormones. It's carbs.<br>It's gluten. It's your metabolism.</p>
+      <p class="big">It's never one thing.<br>It's much more multifaceted than that.</p>
+      <p>And I'd be lying if I said anyone could tell you what to do for the next 30 days after one hour with you.</p>
+      <p>I can't promise you we'll solve everything in 60 minutes.</p>
       <p class="promise">But what I can promise you is this:</p>
-      <p>We'll help you get to the bottom of<br class="m"> the core things that have really kept<br class="m"> you stuck, and walk you through how<br class="m"> I've helped over 1,000 people<br class="m"> make lasting change.</p>
+      <p>We'll help you get to the bottom of the core things that have really kept you stuck, and walk you through how I've helped over 1,000 people make lasting change.</p>
     </div>
 
-    <p class="lead-in">Here's what you'll go through<br class="m"> on a call with a senior member<br class="m"> of my team:</p>
+    <p class="lead-in">Here's what you'll go through on&nbsp;a&nbsp;call with a&nbsp;senior member&nbsp;of&nbsp;my&nbsp;team:</p>
 
     <div class="steps">
       <div class="step">
