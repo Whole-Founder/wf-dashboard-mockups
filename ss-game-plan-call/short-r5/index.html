@@ -39,7 +39,8 @@ h1,h2,h3{text-wrap:balance}
 .hero h1 .gold-ul{text-decoration:underline 2px var(--gold);text-underline-offset:5px}
 .hero-sub{display:flex;align-items:center;gap:12px;margin:14px 0 18px;width:100%;justify-content:center}
 .hero-sub img{width:52px;height:52px;border-radius:50%;border:2px solid var(--gold);object-fit:cover;flex-shrink:0}
-.hero-sub p{font-size:15.5px;line-height:21px;color:var(--white)}
+.hero-sub p{font-size:15.5px;line-height:21px;color:var(--white);text-wrap:wrap}
+p:has(br.m),li:has(br.m),blockquote:has(br.m){text-wrap:wrap}
 .formcard{width:100%;background:var(--card);border:1px solid var(--gold-soft);border-radius:16px;padding:16px 16px 18px;display:flex;flex-direction:column;gap:10px}
 .row2{display:flex;gap:12px}
 .row2 > *{flex:1;min-width:0}
