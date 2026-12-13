@@ -1,0 +1,395 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Strong Standard Game Plan Call (round 5 preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:wght@400;500;600;700&family=Bebas+Neue&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#080D1A; --navy-2:#0F1526; --card:#141A2B; --off:#EEF3F7; --white:#FFFFFF;
+  --gold:#C8A96E; --gold-dark:#8A6D35; --gold-soft:#C8A96E59; --muted:#3A4859; --muted-dark:#A1A3A8;
+  --display:"Bebas Neue",Impact,sans-serif; --serif:"DM Serif Display",Georgia,serif; --body:"DM Sans",system-ui,sans-serif;
+  --r-sm:8px; --r-md:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+body{background:var(--navy);color:var(--navy);font-family:var(--body);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+.wrap{width:100%;max-width:1120px;margin:0 auto}
+.narrow{max-width:560px;margin:0 auto;width:100%}
+.serif{font-family:var(--serif);font-weight:400}
+.eyebrow{font-family:var(--display);font-size:15px;line-height:18px;letter-spacing:.1em;color:var(--gold-dark);text-align:center}
+.ul{text-decoration:underline 1px var(--gold);text-underline-offset:3px}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;height:56px;border-radius:var(--r-sm);background:var(--gold);color:var(--navy);font:700 17px/22px var(--body);text-decoration:none;border:0;cursor:pointer;box-shadow:0 10px 30px #C8A96E33}
+.small{font-size:14px;line-height:20px;text-align:center}
+
+/* ---------- hero ---------- */
+.hero{background:var(--navy);padding:14px 20px 44px;color:var(--white)}
+.hero .narrow{display:flex;flex-direction:column;align-items:center}
+.logo{width:136px;height:auto;margin-bottom:16px}
+.hero h1{font-family:var(--serif);font-weight:400;font-size:26px;line-height:31px;text-align:center;color:var(--white)}
+.hero h1 .gold-ul{text-decoration:underline 2px var(--gold);text-underline-offset:5px}
+.hero-sub{display:flex;align-items:center;gap:12px;margin:14px 0 18px;width:100%;justify-content:center}
+.hero-sub img{width:52px;height:52px;border-radius:50%;border:2px solid var(--gold);object-fit:cover;flex-shrink:0}
+.hero-sub p{font-size:15.5px;line-height:21px;color:var(--white)}
+.formcard{width:100%;background:var(--card);border:1px solid var(--gold-soft);border-radius:16px;padding:16px 16px 18px;display:flex;flex-direction:column;gap:10px}
+.row2{display:flex;gap:12px}
+.row2 > *{flex:1;min-width:0}
+.field{display:flex;flex-direction:column;gap:5px}
+.field label{font-size:14px;line-height:18px;font-weight:600;color:var(--off)}
+.field input{height:46px;border-radius:var(--r-sm);border:1px solid #CBD5E1;background:#fff;padding:0 14px;font:16px var(--body);color:var(--navy);width:100%}
+.field input::placeholder{color:#7B8494}
+.consent{display:flex;gap:12px;align-items:flex-start;padding:2px 2px 0}
+.consent input{width:20px;height:20px;flex-shrink:0;margin-top:1px;accent-color:var(--gold)}
+.consent span{font-size:12px;line-height:15.5px;color:var(--off)}
+.formcard .btn{height:52px;margin-top:2px}
+.next{font-size:14px;line-height:21px;text-align:center;color:#FFFFFFCC;padding-top:2px}
+.preview-note{display:none;font-size:13px;line-height:18px;text-align:center;color:var(--gold)}
+.stats{display:flex;gap:10px;width:100%;margin-top:26px}
+.stat{flex:1;text-align:center}
+.stat b{display:block;font:400 22px/26px var(--display);letter-spacing:.04em;color:var(--gold)}
+.stat span{display:block;font-size:14px;line-height:18px;color:var(--white)}
+
+/* ---------- is this you ---------- */
+.you{background:var(--white);padding:60px 20px 64px}
+.you .narrow{display:flex;flex-direction:column;align-items:center;gap:28px}
+.you h2{font-size:30px;line-height:35px;text-align:center;margin-top:12px}
+.pains{width:100%;border-top:1px solid #4A5A6E26}
+.pain{display:flex;gap:14px;padding:16px 4px;border-bottom:1px solid #4A5A6E26}
+.pain b{width:24px;flex-shrink:0;font:400 20px/27px var(--display);color:var(--gold-dark);text-align:center}
+.pain p{font-size:17px;line-height:27px}
+.quotecard{width:100%;background:#fff;border:1px solid #080D1A14;border-radius:var(--r-md);box-shadow:0 10px 30px #080D1A1F;padding:24px 20px 28px}
+.who{display:flex;gap:14px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--gold-soft);margin-bottom:18px}
+.who img{width:52px;height:52px;border-radius:50%;object-fit:cover}
+.who strong{display:block;font-size:15px;line-height:20px}
+.who span{display:block;font-size:13.5px;line-height:18px;font-weight:700}
+.quotecard p{font-size:16.5px;line-height:27px}
+.turn{text-align:center;display:flex;flex-direction:column;gap:14px}
+.turn h3{font-size:25px;line-height:30px;letter-spacing:-.005em}
+.turn p{font-size:18px;line-height:29px}
+.turn mark{background:linear-gradient(transparent 12%,#C8A96E55 12%,#C8A96E55 92%,transparent 92%);color:var(--navy);font-weight:700;padding:0 2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+
+/* ---------- proof ---------- */
+.proof{background:var(--off);padding:64px 16px}
+.proof-head{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center;margin-bottom:32px}
+.proof-head h2{font-size:27px;line-height:32px}
+.proof-head p{font-size:17px;line-height:28px}
+.results{display:grid;grid-template-columns:1fr;gap:24px}
+.result{background:#fff;border-radius:var(--r-md);box-shadow:0 10px 30px #080D1A1F;padding:20px 12px 22px;display:flex;flex-direction:column;gap:14px}
+.result h3{font-size:21px;line-height:26px;text-align:center;padding-top:4px}
+.result .name{text-align:center}
+.result .name b{display:block;font:400 20px/22px var(--display);letter-spacing:.06em}
+.result .name span{display:block;font-size:14.5px;line-height:22px;color:var(--muted)}
+.ba{display:flex;gap:8px}
+.ba figure{position:relative;flex:1;min-width:0;height:200px;border-radius:var(--r-sm);overflow:hidden}
+.ba img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.ba figcaption{position:absolute;top:8px;left:8px;height:22px;padding:0 8px;border-radius:4px;display:flex;align-items:center;font:400 13px/14px var(--display);letter-spacing:.1em;background:var(--navy);color:#fff}
+.ba figure.after figcaption{background:var(--gold);color:var(--navy)}
+.result blockquote{font-size:15.5px;line-height:25px;padding:14px 8px 0;border-top:1px solid #080D1A14}
+.disclaim{margin-top:24px;font-size:14px;line-height:21px;text-align:center;color:var(--muted)}
+
+/* ---------- letter + call ---------- */
+.call{background:var(--navy);color:var(--white);padding:56px 16px 64px}
+.letter{display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.joey-photo{width:100%;border-radius:var(--r-md);overflow:hidden;border:1px solid var(--gold-soft)}
+.joey-photo img{width:100%;height:320px;object-fit:cover;object-position:50% 18%}
+.desk{font-family:var(--serif);font-size:22px;line-height:28px;color:var(--white);padding-top:4px}
+.desk small{display:block;font:400 14px/18px var(--display);letter-spacing:.12em;color:var(--gold);margin-bottom:6px}
+.letter p{font-size:17px;line-height:27px}
+.letter .soft{color:#FFFFFFB3}
+.letter .big{font-family:var(--serif);font-size:28px;line-height:33px;color:var(--gold);padding:4px 0}
+.letter .promise{font-weight:700}
+.lead-in{margin:34px auto 18px;font-size:19px;line-height:28px;font-weight:700;color:var(--gold);text-align:center}
+.steps{display:grid;grid-template-columns:1fr;gap:16px}
+.step{background:#fff;color:var(--navy);border-radius:var(--r-sm);padding:22px 20px 24px;display:flex;flex-direction:column;gap:12px}
+.step-top{display:flex;align-items:center;gap:12px}
+.num{width:40px;height:40px;flex-shrink:0;border-radius:50%;background:var(--gold);display:flex;align-items:center;justify-content:center;font:400 28px/1 var(--display);color:var(--navy);padding-top:2px}
+.step h3{font-size:18px;line-height:24px;font-weight:700}
+.step p{font-size:16px;line-height:26px}
+.ssm{font-weight:600}
+.guarantee{margin-top:32px;background:#fff;color:var(--navy);border-radius:var(--r-md);border:2px solid var(--gold);padding:36px 20px 34px;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.seal{width:112px;height:112px;border-radius:50%;background:var(--navy);border:2px solid var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--display)}
+.seal b{font-weight:400;font-size:38px;line-height:36px;color:var(--gold);letter-spacing:.02em}
+.seal i{font-style:normal;font-size:14px;line-height:15px;color:#fff;letter-spacing:.12em}
+.seal em{font-style:normal;font-size:11px;line-height:13px;color:var(--gold);letter-spacing:.1em}
+.guarantee h3{font-size:28px;line-height:33px}
+.guarantee p{font-size:17px;line-height:27px}
+.call-cta{margin-top:28px;display:flex;flex-direction:column;align-items:center;gap:12px}
+.call-cta .small{color:var(--muted-dark)}
+
+/* ---------- qualify ---------- */
+.qualify{background:var(--off);padding:64px 20px}
+.qualify .narrow{display:flex;flex-direction:column;gap:22px}
+.qualify h2{font-size:28px;line-height:33px;text-align:center}
+.qlabel{font-size:18px;line-height:26px;font-weight:700}
+.yes{display:flex;flex-direction:column;gap:14px;list-style:none}
+.yes li{display:flex;gap:12px;font-size:17px;line-height:27px}
+.yes svg{flex-shrink:0;margin-top:4px}
+.nolist{list-style:none;background:#fff;border:1px solid #080D1A24;border-radius:var(--r-md);padding:4px 16px}
+.nolist li{display:flex;gap:14px;padding:18px 0;border-bottom:1px solid #080D1A1A;font-size:16px;line-height:26px}
+.nolist li:last-child{border-bottom:0}
+.nolist svg{flex-shrink:0;margin-top:1px}
+.qualify .cta{display:flex;flex-direction:column;align-items:center;gap:12px;padding-top:6px}
+.qualify .btn{box-shadow:0 10px 24px #080D1A26}
+
+/* ---------- apply ---------- */
+.apply{background:var(--navy);color:var(--white);padding:64px 20px 56px}
+.apply .narrow{display:flex;flex-direction:column;gap:22px;align-items:center}
+.apply h2{font-size:28px;line-height:33px;text-align:center}
+.apply .intro{font-size:17px;line-height:28px;text-align:center}
+.sig{display:flex;align-items:center;gap:16px;justify-content:center;padding-top:4px}
+.sig img{width:56px;height:56px;border-radius:50%;border:2px solid var(--gold);object-fit:cover}
+.sig b{display:block;font-size:15.5px;line-height:22px}
+.sig span{display:block;font-size:13.5px;line-height:20px}
+
+footer{background:var(--navy-2);color:var(--muted-dark);padding:28px 20px 36px}
+footer .narrow{display:flex;flex-direction:column;gap:16px}
+footer img{width:150px}
+footer p{font-size:13.5px;line-height:21px}
+footer nav{display:flex;gap:16px}
+footer a{color:#fff;font-size:14px;line-height:44px}
+
+/* ---------- desktop ---------- */
+@media (min-width:768px){
+  .hero{padding:28px 32px 64px}
+  .logo{width:160px;margin-bottom:36px}
+  .hero h1{font-size:44px;line-height:52px}
+  .hero-sub{margin:22px 0 28px}
+  .hero-sub p{font-size:18px;line-height:26px}
+  .formcard{padding:24px}
+  .you,.proof,.call,.qualify,.apply{padding-top:96px;padding-bottom:96px}
+  .you h2,.proof-head h2,.qualify h2,.apply h2{font-size:40px;line-height:46px}
+  .proof-head{max-width:720px;margin:0 auto 44px}
+  .letter{max-width:620px;margin:0 auto}
+  .joey-photo{max-width:520px}
+  .joey-photo img{height:420px}
+  .letter .big{font-size:34px;line-height:40px}
+  .steps{grid-template-columns:1fr 1fr;max-width:960px;margin:0 auto}
+  .guarantee{max-width:720px;margin:40px auto 0}
+  .call-cta{max-width:480px;margin-left:auto;margin-right:auto}
+}
+@media (min-width:1024px){
+  .results{grid-template-columns:repeat(3,1fr)}
+  .ba figure{height:220px}
+}
+</style>
+</head>
+<body>
+
+<!-- ===== 1. Hero + form ===== -->
+<header class="hero">
+  <div class="narrow">
+    <img class="logo" src="assets/ss-logo-white.webp" alt="Strong Standard" width="640" height="76">
+    <h1>Find out the <span class="gold-ul">2 or 3 things</span><br>keeping your body<br>from changing</h1>
+    <div class="hero-sub">
+      <img src="assets/joey-headshot.webp" alt="Dr. Joey Muñoz, PhD" width="384" height="384">
+      <p>On a free 60-minute Game Plan Call<br class="m"> with the team of Dr. Joey Muñoz,<br class="m"> PhD in Nutritional Sciences.</p>
+    </div>
+    <form class="formcard" id="top-form" novalidate>
+      <div class="row2">
+        <div class="field"><label for="f1">First name</label><input id="f1" autocomplete="given-name"></div>
+        <div class="field"><label for="l1">Last name</label><input id="l1" autocomplete="family-name"></div>
+      </div>
+      <div class="field"><label for="e1">Email</label><input id="e1" type="email" autocomplete="email"></div>
+      <div class="field"><label for="p1">Phone</label><input id="p1" type="tel" autocomplete="tel" placeholder="+1 555 123 4567"></div>
+      <label class="consent"><input type="checkbox"><span>I agree to receive texts and calls from Strong Standard, including automated, <span style="white-space:nowrap">pre-recorded</span> or <span style="white-space:nowrap">AI-voice</span> calls and marketing messages. Reply STOP to opt out anytime.</span></label>
+      <button class="btn" type="submit">Continue to step 2</button>
+      <p class="next">Next: a few quick questions. If it's a fit,<br class="m"> you'll pick a time for your call.</p>
+      <p class="preview-note">Preview only. This form does not send.</p>
+    </form>
+    <div class="stats">
+      <div class="stat"><b>1,000+</b><span>people coached<br>1-on-1</span></div>
+      <div class="stat"><b>10+ years</b><span>coaching<br>clients</span></div>
+      <div class="stat"><b>7</b><span>credentialed<br>coaches</span></div>
+    </div>
+  </div>
+</header>
+
+<!-- ===== 2. Is this you ===== -->
+<section class="you">
+  <div class="narrow">
+    <div>
+      <div class="eyebrow">IS THIS YOU?</div>
+      <h2 class="serif">You eat well.<br>You work out.<br>So why won't<br class="m"> your body change?</h2>
+    </div>
+    <div class="pains">
+      <div class="pain"><b>01</b><p>You work out, you watch what<br class="m"> you eat, and you still can't<br class="m"> lose the weight.</p></div>
+      <div class="pain"><b>02</b><p>You start strong, then a work trip<br class="m"> or a sick kid throws you off,<br class="m"> and weeks go by before<br class="m"> you work out again.</p></div>
+      <div class="pain"><b>03</b><p>Work and family get your time first,<br class="m"> and you end up putting yourself last.</p></div>
+    </div>
+    <div class="quotecard">
+      <div class="who">
+        <img src="assets/69e10fe20b562c72811d250c.webp" alt="Kristin Kilburg" width="240" height="256">
+        <div><strong>Kristin Kilburg</strong><span>Consistent workouts and<br>meal prep, still stuck</span></div>
+      </div>
+      <p>"I was working out consistently, meal<br class="m"> prepping every week, getting seven<br class="m"> hours of sleep, <span class="ul">and still wasn't</span><br class="m"> <span class="ul">seeing results</span>. I was stuck in<br class="m"> the all‑or‑nothing mindset trap."</p>
+    </div>
+    <div class="turn">
+      <h3 class="serif">Your effort isn't the problem.</h3>
+      <p>The problem is you've been following<br class="m"> <mark>plans that weren't built for your body<br class="m"> or your schedule.</mark></p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 3. Proof ===== -->
+<section class="proof">
+  <div class="wrap">
+    <div class="proof-head">
+      <h2 class="serif">Three clients who had<br class="m"> “tried everything,”<br class="m"> and what finally<br class="m"> worked for them</h2>
+      <p>Each one came in with a busy life<br class="m"> and a history of attempts that didn't last.</p>
+    </div>
+    <div class="results">
+      <article class="result">
+        <h3 class="serif">Nate lost 25 lbs in 5 months<br>while raising four kids</h3>
+        <div class="name"><b>NATE WALDRON</b><span>Works at a bank, coaches executives<br>Husband and father of four</span></div>
+        <div class="ba">
+          <figure><img src="assets/69dd46411774270f1d874989.webp" alt="Nate Waldron before coaching"><figcaption>BEFORE</figcaption></figure>
+          <figure class="after"><img src="assets/69fe46e47285562721cfed91.webp" alt="Nate Waldron after coaching"><figcaption>AFTER</figcaption></figure>
+        </div>
+        <blockquote>"The big difference here<br class="m"> is <span class="ul">the habits they build</span><br class="m"> <span class="ul">so that you can do this on your own</span>."</blockquote>
+      </article>
+      <article class="result">
+        <h3 class="serif">Randy lost 70+ lbs and feels<br>stronger than ever at 62</h3>
+        <div class="name"><b>RANDY SPLINTER</b><span>Software engineer · Started at 277 lbs</span></div>
+        <div class="ba">
+          <figure><img src="assets/69dd472ce34cc263fb774681.webp" alt="Randy Splinter before coaching"><figcaption>BEFORE</figcaption></figure>
+          <figure class="after"><img src="assets/69de5a7b3677cf2ce259dc65.webp" alt="Randy Splinter after coaching"><figcaption>AFTER</figcaption></figure>
+        </div>
+        <blockquote>"My coach helped me redesign<br class="m"> my training to <span class="ul">fit not just my goals,</span><br class="m"> <span class="ul">but my life at 62</span>."</blockquote>
+      </article>
+      <article class="result">
+        <h3 class="serif">Penny lost 15 lbs and 2 inches<br>during menopause, at 58</h3>
+        <div class="name"><b>PENNY ENGLISH</b><span>Vice president · Wife and mother</span></div>
+        <div class="ba">
+          <figure><img src="assets/69de5c29d8d5f6ae836d61a1.webp" alt="Penny English before coaching"><figcaption>BEFORE</figcaption></figure>
+          <figure class="after"><img src="assets/69de5b88d8d5f6ae836d36d8.webp" alt="Penny English after coaching"><figcaption>AFTER</figcaption></figure>
+        </div>
+        <blockquote>"<span class="ul">The best money we have ever spent</span><br class="m"> <span class="ul">as a family</span>. I am a better wife, a better<br class="m"> mother, and a better VP."</blockquote>
+      </article>
+    </div>
+    <p class="disclaim">The client results on this page are<br class="m"> individual, and they are not typical.</p>
+  </div>
+</section>
+
+<!-- ===== 4. Letter + what happens on the call + guarantee ===== -->
+<section class="call">
+  <div class="wrap">
+    <div class="letter">
+      <div class="joey-photo"><img src="assets/69e11b0150b9a3263a54cd77.webp" alt="Dr. Joey Muñoz, PhD" width="1080" height="1350"></div>
+      <div class="desk"><small>FROM THE DESK OF</small>Dr. Joey Muñoz, PhD</div>
+      <p>Everybody online is trying<br class="m"> to sell you the one thing<br class="m"> that's going to fix everything.</p>
+      <p class="soft">It's your hormones. It's carbs.<br class="m"> It's gluten. It's your metabolism.</p>
+      <p class="big">It's never one thing.<br>It's much more<br class="m"> multifaceted than that.</p>
+      <p>And I'd be lying if I said anyone could<br class="m"> tell you what to do for the next 30 days<br class="m"> after one hour with you.</p>
+      <p>I can't promise you we'll solve<br class="m"> everything in 60 minutes.</p>
+      <p class="promise">But what I can promise you is this:</p>
+      <p>We'll help you get to the bottom of<br class="m"> the core things that have really kept<br class="m"> you stuck, and walk you through how<br class="m"> I've helped over 1,000 people<br class="m"> make lasting change.</p>
+    </div>
+
+    <p class="lead-in">Here's what you'll go through<br class="m"> on a call with a senior member<br class="m"> of my team:</p>
+
+    <div class="steps">
+      <div class="step">
+        <div class="step-top"><div class="num">1</div><h3>Find out why you're stuck</h3></div>
+        <p>We'll go over how you eat, how you train,<br class="m"> and what you've tried, then name<br class="m"> the 2 or 3 things holding you back<br class="m"> and the reason behind each.</p>
+      </div>
+      <div class="step">
+        <div class="step-top"><div class="num">2</div><h3>See what's still possible<br class="m"> for your body</h3></div>
+        <p>Feel like you're getting too old,<br class="m"> in or past menopause, recovering<br class="m"> after surgery, on a weight-loss drug,<br class="m"> or too busy with work and family?</p>
+        <p>We'll show you how you can still<br class="m"> build muscle, lose fat and protect<br class="m"> your health for the years ahead.</p>
+      </div>
+      <div class="step">
+        <div class="step-top"><div class="num">3</div><h3>See how a PhD-led team<br class="m"> builds a strategy around<br class="m"> your life</h3></div>
+        <p>We take what's holding you back and<br class="m"> show you how each part of<br class="m"> the <span class="ssm">Strong Standard Method™</span> would<br class="m"> handle it, around your schedule,<br class="m"> your travel and the foods you like.</p>
+        <p>If you join, you'll get your full plan<br class="m"> and roadmap at your kickoff call.</p>
+      </div>
+      <div class="step">
+        <div class="step-top"><div class="num">4</div><h3>Get a straight answer<br class="m"> on fit and cost</h3></div>
+        <p>We'll tell you honestly whether<br class="m"> coaching is the right move for you<br class="m"> right now, what it costs, and<br class="m"> the ways you can pay.</p>
+      </div>
+    </div>
+
+    <div class="guarantee">
+      <div class="seal"><b>24</b><i>HOUR</i><em>GUARANTEE</em></div>
+      <div class="eyebrow">THE 24-HOUR “LOVE YOUR COACH<br class="m"> &amp; PLAN” GUARANTEE</div>
+      <h3 class="serif">Judge us after<br class="m"> your first<br class="m"> coaching call</h3>
+      <p>If you join and it's not the right fit,<br class="m"> tell us within 24 hours of your<br class="m"> kickoff call. We'll switch your coach<br class="m"> or give you a full refund,<br class="m"> no questions asked.</p>
+    </div>
+
+    <div class="call-cta">
+      <a class="btn" href="#apply">Apply for my free Game Plan Call</a>
+      <p class="small">Takes under 3 minutes.<br>Your spouse or partner is welcome<br class="m"> to join the call.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5. Do I qualify ===== -->
+<section class="qualify">
+  <div class="narrow">
+    <h2 class="serif">Do I qualify<br class="m"> for the Strong Standard<br class="m"> Game Plan Call?</h2>
+    <p class="qlabel">The answer is <span class="ul">yes</span> if:</p>
+    <ul class="yes">
+      <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#C8A96E"/><path d="M6 10.3l2.7 2.7L14 7.5" fill="none" stroke="#080D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>You have a demanding job<br class="m"> and a full life, and you need<br class="m"> a plan that fits around it.</span></li>
+      <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#C8A96E"/><path d="M6 10.3l2.7 2.7L14 7.5" fill="none" stroke="#080D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>You're doing all the "right things,"<br class="m"> and it's not working.</span></li>
+      <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#C8A96E"/><path d="M6 10.3l2.7 2.7L14 7.5" fill="none" stroke="#080D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>You stop every time life gets busy,<br class="m"> and you're tired of starting over.</span></li>
+      <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#C8A96E"/><path d="M6 10.3l2.7 2.7L14 7.5" fill="none" stroke="#080D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>You want to be strong, lean<br class="m"> and healthy for decades.</span></li>
+      <li><svg width="18" height="18" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#C8A96E"/><path d="M6 10.3l2.7 2.7L14 7.5" fill="none" stroke="#080D1A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><span>You're ready to invest in six months<br class="m"> of coaching and make your health<br class="m"> a priority, knowing it takes<br class="m"> time and effort.</span></li>
+    </ul>
+    <p class="qlabel" style="padding-top:8px">It isn't for you if you:</p>
+    <ul class="nolist">
+      <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="#080D1A" stroke-width="2.2" stroke-linecap="round"/></svg><span>Want to lose 30 lbs in 30 days,<br class="m"> or any other quick fix.</span></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="#080D1A" stroke-width="2.2" stroke-linecap="round"/></svg><span>Want someone to hand<br class="m"> you a plan and take full<br class="m"> responsibility for your results.</span></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="#080D1A" stroke-width="2.2" stroke-linecap="round"/></svg><span>Aren't ready to be consistent yet,<br class="m"> or tend to go silent<br class="m"> when things get hard.</span></li>
+      <li><svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="#080D1A" stroke-width="2.2" stroke-linecap="round"/></svg><span>Are mainly looking<br class="m"> for the cheapest option available.</span></li>
+    </ul>
+    <div class="cta">
+      <a class="btn" href="#apply">Apply for my free Game Plan Call</a>
+      <p class="small" style="color:var(--muted)">Takes under 3 minutes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 6. Apply ===== -->
+<section class="apply" id="apply">
+  <div class="narrow">
+    <h2 class="serif">Ready to apply<br class="m"> for your Strong Standard<br class="m"> Game Plan Call?</h2>
+    <p class="intro">By the end of the call, you'll know<br class="m"> what's still possible for your body<br class="m"> and whether Dr. Joey's program<br class="m"> is the right fit.</p>
+    <form class="formcard" id="bottom-form" novalidate>
+      <div class="row2">
+        <div class="field"><label for="f2">First name</label><input id="f2" autocomplete="given-name"></div>
+        <div class="field"><label for="l2">Last name</label><input id="l2" autocomplete="family-name"></div>
+      </div>
+      <div class="field"><label for="e2">Email</label><input id="e2" type="email" autocomplete="email"></div>
+      <div class="field"><label for="p2">Phone</label><input id="p2" type="tel" autocomplete="tel" placeholder="+1 555 123 4567"></div>
+      <label class="consent"><input type="checkbox"><span>I agree to receive texts and calls from Strong Standard, including automated, <span style="white-space:nowrap">pre-recorded</span> or <span style="white-space:nowrap">AI-voice</span> calls and marketing messages. Reply STOP to opt out anytime.</span></label>
+      <button class="btn" type="submit">Continue to step 2</button>
+      <p class="next">Next: a few quick questions. If it's a fit,<br class="m"> you'll pick a time for your call.</p>
+      <p class="preview-note">Preview only. This form does not send.</p>
+    </form>
+    <div class="sig">
+      <img src="assets/joey-headshot.webp" alt="Dr. Joey Muñoz, PhD" width="384" height="384">
+      <div><b>Dr. Joey Muñoz, PhD</b><span>Founder, Strong Standard Coaching</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="narrow">
+    <img src="assets/ss-logo-white.webp" alt="Strong Standard" width="640" height="76">
+    <p>Strong Standard Coaching provides nutrition and fitness coaching, not medical advice. Talk to your doctor before you change your diet, exercise or medication.</p>
+    <p>Copyright 2026 Strong Standard Coaching.<br>All rights reserved.</p>
+    <nav><a href="https://strongstandard.com/privacy-policy">Privacy Policy</a><a href="https://strongstandard.com/terms-of-service">Terms of Service</a></nav>
+  </div>
+</footer>
+
+<script>
+document.querySelectorAll('form').forEach(function(f){
+  f.addEventListener('submit',function(e){e.preventDefault();f.querySelector('.preview-note').style.display='block';});
+});
+</script>
+</body>
+</html>
