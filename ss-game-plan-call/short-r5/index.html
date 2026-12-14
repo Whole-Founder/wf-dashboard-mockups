@@ -98,6 +98,9 @@ p:has(br.m),li:has(br.m),blockquote:has(br.m){text-wrap:wrap}
 .disclaim{margin-top:24px;font-size:14px;line-height:21px;text-align:center;color:var(--muted)}
 
 /* ---------- letter + call ---------- */
+.seal-wrap{width:176px;margin:0 auto}
+.v2-seal{display:block;width:100%;height:auto}
+@media (min-width:768px){.seal-wrap{width:200px}}
 .call{background:var(--navy);color:var(--white);padding:56px 16px 64px}
 .letter{display:flex;flex-direction:column;align-items:stretch;gap:18px;text-align:left}
 .joey-photo{width:100%;border-radius:var(--r-md);overflow:hidden;border:1px solid var(--gold-soft)}
@@ -117,10 +120,6 @@ p:has(br.m),li:has(br.m),blockquote:has(br.m){text-wrap:wrap}
 .step p{font-size:16px;line-height:26px}
 .ssm{font-weight:600}
 .guarantee{margin-top:32px;background:#fff;color:var(--navy);border-radius:var(--r-md);border:2px solid var(--gold);padding:36px 20px 34px;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
-.seal{width:112px;height:112px;border-radius:50%;background:var(--navy);border:2px solid var(--gold);display:flex;flex-direction:column;align-items:center;justify-content:center;font-family:var(--display)}
-.seal b{font-weight:400;font-size:38px;line-height:36px;color:var(--gold);letter-spacing:.02em}
-.seal i{font-style:normal;font-size:14px;line-height:15px;color:#fff;letter-spacing:.12em}
-.seal em{font-style:normal;font-size:11px;line-height:13px;color:var(--gold);letter-spacing:.1em}
 .guarantee h3{font-size:25px;line-height:31px}
 @media (min-width:768px){.guarantee h3{font-size:32px;line-height:38px}}
 .guarantee p{font-size:17px;line-height:27px}
@@ -320,10 +319,10 @@ footer a{color:#fff;font-size:14px;line-height:44px}
     </div>
 
     <div class="guarantee">
-      <div class="seal"><b>24</b><i>HOUR</i><em>GUARANTEE</em></div>
+      <div class="seal-wrap"><svg class="v2-seal" viewBox="0 0 220 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The 24-Hour Love Your Coach and Plan Guarantee"><defs><linearGradient id="gsG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F3DFAE"/><stop offset=".35" stop-color="#C8A96E"/><stop offset=".6" stop-color="#9A7C46"/><stop offset="1" stop-color="#E2C88E"/></linearGradient><radialGradient id="gsN" cx="50%" cy="40%" r="60%"><stop offset="0" stop-color="#1A2340"/><stop offset="1" stop-color="#080D1A"/></radialGradient><path id="gsTop" d="M110,110 m-74,0 a74,74 0 1,1 148,0"/><path id="gsBot" d="M110,110 m-84,0 a84,84 0 0,0 168,0"/><filter id="gsGlow" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="6"/></filter></defs><circle cx="110" cy="110" r="100" fill="#C8A96E" opacity=".35" filter="url(#gsGlow)"/><polygon fill="url(#gsG)" points="110.0,6.0 118.4,14.4 128.1,7.6 134.8,17.3 145.6,12.3 150.6,23.0 162.0,19.9 165.1,31.4 176.8,30.3 177.9,42.1 189.7,43.2 188.6,54.9 200.1,58.0 197.0,69.4 207.7,74.4 202.7,85.2 212.4,91.9 205.6,101.6 214.0,110.0 205.6,118.4 212.4,128.1 202.7,134.8 207.7,145.6 197.0,150.6 200.1,162.0 188.6,165.1 189.7,176.8 177.9,177.9 176.8,189.7 165.1,188.6 162.0,200.1 150.6,197.0 145.6,207.7 134.8,202.7 128.1,212.4 118.4,205.6 110.0,214.0 101.6,205.6 91.9,212.4 85.2,202.7 74.4,207.7 69.4,197.0 58.0,200.1 54.9,188.6 43.2,189.7 42.1,177.9 30.3,176.8 31.4,165.1 19.9,162.0 23.0,150.6 12.3,145.6 17.3,134.8 7.6,128.1 14.4,118.4 6.0,110.0 14.4,101.6 7.6,91.9 17.3,85.2 12.3,74.4 23.0,69.4 19.9,58.0 31.4,54.9 30.3,43.2 42.1,42.1 43.2,30.3 54.9,31.4 58.0,19.9 69.4,23.0 74.4,12.3 85.2,17.3 91.9,7.6 101.6,14.4"/><circle cx="110" cy="110" r="92" fill="url(#gsN)"/><circle cx="110" cy="110" r="88" fill="none" stroke="url(#gsG)" stroke-width="2.5"/><circle cx="110" cy="110" r="60" fill="none" stroke="url(#gsG)" stroke-width="1.5"/><circle cx="110" cy="110" r="56" fill="none" stroke="#C8A96E" stroke-opacity=".4" stroke-width="1"/><text font-family="'DM Sans',system-ui,sans-serif" font-weight="700" font-size="12.5" letter-spacing="1.4" fill="#F0D9A4"><textPath href="#gsTop" startOffset="50%" text-anchor="middle">LOVE YOUR COACH &amp; PLAN</textPath></text><text font-family="'DM Sans',system-ui,sans-serif" font-weight="700" font-size="15" letter-spacing="3.4" fill="#F0D9A4"><textPath href="#gsBot" startOffset="50%" text-anchor="middle">GUARANTEE</textPath></text><g fill="#E2C88E"><path d="M30 110 l3.5-7 3.5 7-3.5 7z" transform="translate(-6 0)"/><path d="M184 110 l3.5-7 3.5 7-3.5 7z" transform="translate(6 0)"/></g><text x="110" y="128" text-anchor="middle" font-family="'Bebas Neue',sans-serif" font-size="66" fill="#FFFFFF">24</text><text x="110" y="150" text-anchor="middle" font-family="'Bebas Neue',sans-serif" font-size="19" letter-spacing="5" fill="#C8A96E">HOUR</text></svg></div>
       <div class="eyebrow">THE 24-HOUR “LOVE YOUR COACH<br class="m"> &amp; PLAN” GUARANTEE</div>
       <h3 class="serif">Judge us after<br class="m"> your first coaching call</h3>
-      <p>If you join and it's not the right fit,<br class="m"> tell us within 24 hours of your<br class="m"> kickoff call. We'll switch your coach<br class="m"> or give you a full refund,<br class="m"> no questions asked.</p>
+      <p>If you join and it's not the right fit,<br class="m"> tell us within 24 hours<br class="m"> of your kickoff call.<br class="m"> We'll switch your coach<br class="m"> or give you a full refund,<br class="m"> no questions asked.</p>
     </div>
 
     <div class="call-cta">
